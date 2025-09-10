@@ -1,16 +1,16 @@
-# 🚀 ESP32 Stepper Motor Controller (28BYJ-48 + ULN2003)
+# ESP32 Stepper Motor Controller (28BYJ-48 + ULN2003)
 
 This project demonstrates how to control a **28BYJ-48 stepper motor** with an **ESP32** using **FreeRTOS**, **ESP-IDF timers**, and **GPIO interrupts**.  
 It supports **Full-step**, **Half-step**, and **Wave-drive** modes, with button-controlled rotation in both **clockwise** and **counter-clockwise** directions.
 
 ---
 
-## 📸 Hardware Setup
+## Hardware Setup
 ![Breadboard setup with ESP32, ULN2003 driver, 28BYJ-48 stepper motor, and buttons](docs/setup.jpg)
 
 ---
 
-## 📌 Features
+## Features
 - Control of 28BYJ-48 stepper motor via **ULN2003 driver board**
 - **Three stepping modes**:
   - Half-step (best precision)
@@ -23,7 +23,7 @@ It supports **Full-step**, **Half-step**, and **Wave-drive** modes, with button-
 
 ---
 
-## 🛠 Hardware Requirements
+## Hardware Requirements
 - **ESP32 DevKit v1** (or similar)
 - **28BYJ-48 stepper motor**
 - **ULN2003 driver board**
